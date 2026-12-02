@@ -1,6 +1,6 @@
 # Brazil 2026 presidential runoff — live projection
 
-**Live dashboard:** https://juanpintoselso33.github.io/brasil-2026-proyeccion/
+**Live dashboard:** https://juanpintoselso33.github.io/brasil-2026-proyeccion/?lang=en
 
 ![Dashboard](docs/screenshot.png)
 
